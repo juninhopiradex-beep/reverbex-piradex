@@ -46,6 +46,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: ROOM-X-capturas-UI
           path: ROOM-X/capturas/*.png
 
@@ -172,6 +173,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: ROOM-X-by-Piradex-macOS
           path: |
             ROOM-X/ROOM-X-by-Piradex-*-macOS-AppleSilicon.pkg
@@ -262,6 +264,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: ROOM-X-by-Piradex-Windows
           path: |
             ROOM-X/out-win/*
